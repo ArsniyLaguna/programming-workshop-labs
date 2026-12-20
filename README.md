@@ -13,3 +13,9 @@
 Инструкции по запуску находятся в папках работ: [ЛР 1](LR1_marvel/README.md), [ЛР 2](LR2_marvel/README.md) и [ЛР 3](LR3_marvel/README.md) и [ЛР 4](LR4_marvel/README.md) и [ЛР 5](LR5_marvel/README.md).
 
 Для подготовки к защите: [вопросы и ответы по ЛР 2 и ЛР 3](DEFENSE_LR2_LR3.md).
+
+## Подготовка к демоэкзамену
+
+[Учебный ноутбук с пояснениями](OBUCHENIE_K_DEMO/logunov.ipynb) охватывает путь от загрузки данных до оценки моделей.
+
+Открой папку `OBUCHENIE_K_DEMO` в VS Code. В окружении Python 3.12 выполни `python -m pip install -r requirements.txt`, выбери это окружение как ядро ноутбука и запусти все ячейки по порядку.
